@@ -3,13 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="description" content="Резюме Кульки Юрія Степановича">
-    <meta name="keywords" content="HTML, CSS, резюме, CV, кібербезпека">
+    <meta name="keywords" content="HTML, CSS, JavaScript, резюме, CV, кібербезпека">
     <meta name="author" content="Кулька Юрій Степанович">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Резюме - Кулька Юрій Степанович</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <div class="theme-panel">
+        <button id="themeToggle">Перемкнути тему</button>
+    </div>
+
     <div class="resume">
         <div class="circle yellow-circle"></div>
         <div class="circle blue-circle"></div>
@@ -50,7 +54,7 @@
                         <h4>2024 — PRESENT</h4>
                         <p>
                             Виконання лабораторних робіт і навчальних проєктів з HTML,
-                            CSS, основ веброзробки, комп’ютерних мереж та кібербезпеки.
+                            CSS, JavaScript, основ веброзробки, комп’ютерних мереж та кібербезпеки.
                         </p>
                     </article>
 
@@ -59,8 +63,7 @@
                         <h4>2024 — PRESENT</h4>
                         <p>
                             Проходження навчальних курсів з ІТ-напрямку, робота з GitHub,
-                            створення простих вебсторінок та ознайомлення з принципами
-                            безпечної роботи в інтернеті.
+                            створення вебсторінок та ознайомлення з принципами безпечної роботи в інтернеті.
                         </p>
                     </article>
                 </section>
@@ -81,8 +84,8 @@
                         <h3>НАВЧАННЯ В ІТ</h3>
                         <h4>2024 — PRESENT</h4>
                         <p>
-                            Вивчення основ HTML, CSS, Git, GitHub, комп’ютерних мереж,
-                            інформаційної безпеки та захисту персональних даних.
+                            Вивчення основ HTML, CSS, JavaScript, Git, GitHub,
+                            комп’ютерних мереж та інформаційної безпеки.
                         </p>
                     </article>
                 </section>
@@ -94,10 +97,10 @@
                 <ul class="skills">
                     <li>HTML</li>
                     <li>CSS</li>
+                    <li>JavaScript</li>
                     <li>GitHub</li>
                     <li>Кібербезпека</li>
                     <li>Комп’ютерні мережі</li>
-                    <li>Офісні програми</li>
                 </ul>
             </section>
 
@@ -106,8 +109,7 @@
                 <p>
                     У вільний час цікавлюся сучасними ІТ-технологіями, кібербезпекою,
                     веброзробкою та комп’ютерними мережами. Працюю над навчальними
-                    завданнями, вдосконалюю навички роботи з HTML і CSS, а також
-                    розвиваю уважність до деталей та вміння працювати з технічною інформацією.
+                    завданнями, вдосконалюю навички роботи з HTML, CSS і JavaScript.
                 </p>
             </section>
 
@@ -119,7 +121,44 @@
                     <li>Англійська — базовий рівень</li>
                 </ul>
             </section>
+
+            <section class="section comments-section">
+                <h2>COMMENTS FROM PREVIOUS EMPLOYERS</h2>
+                <div id="commentsContainer">
+                    <p>Завантаження коментарів...</p>
+                </div>
+            </section>
         </main>
+
+        <footer class="footer">
+            <h2>LOCAL STORAGE INFO</h2>
+            <div id="storageInfo"></div>
+        </footer>
     </div>
+
+    <div id="modalWindow" class="modal">
+        <div class="modal-content">
+            <button id="closeModal" class="close-button">×</button>
+            <h2>Форма зворотного зв’язку</h2>
+
+            <form action="https://formspree.io/f/ВАШ_ЕНДПОЙНТ" method="POST">
+                <label for="name">Ім’я</label>
+                <input type="text" id="name" name="name" placeholder="Введіть ім’я" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Введіть email" required>
+
+                <label for="phone">Номер телефону</label>
+                <input type="tel" id="phone" name="phone" placeholder="+380 XX XXX XX XX" required>
+
+                <label for="message">Повідомлення</label>
+                <textarea id="message" name="message" rows="5" placeholder="Введіть повідомлення" required></textarea>
+
+                <button type="submit">Відправити</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
 </body>
 </html>

@@ -9,10 +9,24 @@ body {
     color: #111111;
 }
 
+.theme-panel {
+    width: 900px;
+    margin: 25px auto 0 auto;
+    text-align: right;
+}
+
+.theme-panel button {
+    padding: 10px 18px;
+    border: 1px solid #111111;
+    background-color: #fbf8ef;
+    cursor: pointer;
+    font-weight: 700;
+}
+
 .resume {
     width: 900px;
     min-height: 1100px;
-    margin: 30px auto;
+    margin: 15px auto 30px auto;
     padding: 55px 70px;
     background-color: #fbf8ef;
     position: relative;
@@ -116,11 +130,6 @@ main {
     line-height: 1.45;
 }
 
-.about p,
-.activities p {
-    padding: 0 0 0 0;
-}
-
 .two-columns {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -158,10 +167,6 @@ article p {
     padding-right: 18px;
 }
 
-.skills-section {
-    margin-top: 40px;
-}
-
 .skills {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -177,17 +182,160 @@ article p {
     line-height: 1.6;
 }
 
-a:hover {
-    color: #0066cc;
+.comment-card {
+    border-bottom: 1px dashed #777777;
+    padding: 12px 0;
 }
 
-.section:hover {
-    background-color: rgba(255, 255, 255, 0.55);
+.comment-card:last-child {
+    border-bottom: none;
+}
+
+.comment-card h3 {
+    margin: 0 0 6px 0;
+    font-size: 17px;
+}
+
+.comment-card p {
+    margin: 5px 0;
+}
+
+.footer {
+    position: relative;
+    z-index: 2;
+    margin-top: 40px;
+    border: 1px dashed #777777;
+    padding: 10px;
+}
+
+.footer h2 {
+    margin: 0 0 10px 0;
+    font-size: 24px;
+}
+
+.footer p {
+    margin: 5px 0;
+    font-size: 13px;
+    word-break: break-word;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 20;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.65);
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-content {
+    width: 420px;
+    background-color: #fbf8ef;
+    padding: 25px;
+    border-radius: 8px;
+    position: relative;
+}
+
+.modal-content h2 {
+    margin-top: 0;
+}
+
+.modal-content label {
+    display: block;
+    margin-top: 12px;
+    font-weight: 700;
+}
+
+.modal-content input,
+.modal-content textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #777777;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.modal-content button[type="submit"] {
+    margin-top: 15px;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background-color: #111111;
+    color: #ffffff;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.close-button {
+    position: absolute;
+    right: 12px;
+    top: 8px;
+    border: none;
+    background: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+body.dark-theme {
+    background-color: #111827;
+    color: #f9fafb;
+}
+
+body.dark-theme .resume {
+    background-color: #1f2937;
+}
+
+body.dark-theme .section,
+body.dark-theme .header,
+body.dark-theme .footer {
+    border-color: #d1d5db;
+    background-color: rgba(255, 255, 255, 0.06);
+}
+
+body.dark-theme .section h2,
+body.dark-theme .contacts,
+body.dark-theme .contacts p {
+    border-color: #d1d5db;
+}
+
+body.dark-theme .theme-panel button {
+    background-color: #1f2937;
+    color: #ffffff;
+    border-color: #ffffff;
+}
+
+body.dark-theme .modal-content {
+    background-color: #1f2937;
+    color: #ffffff;
+}
+
+body.dark-theme .modal-content input,
+body.dark-theme .modal-content textarea {
+    background-color: #111827;
+    color: #ffffff;
+    border-color: #d1d5db;
+}
+
+body.dark-theme .yellow-circle {
+    background-color: #b7791f;
+}
+
+body.dark-theme .blue-circle,
+body.dark-theme .small-blue-circle {
+    background-color: #155e75;
 }
 
 @media (max-width: 950px) {
-    .resume {
+    .resume,
+    .theme-panel {
         width: 95%;
+    }
+
+    .resume {
         padding: 35px 25px;
     }
 
@@ -216,5 +364,9 @@ a:hover {
 
     .name-block h1 {
         font-size: 55px;
+    }
+
+    .modal-content {
+        width: 90%;
     }
 }
