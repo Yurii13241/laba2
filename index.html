@@ -2,225 +2,124 @@
 <html lang="uk">
 <head>
     <meta charset="UTF-8">
-    <meta name="description" content="Резюме студента Кульки Юрія Степановича">
-    <meta name="keywords" content="HTML, резюме, CV, кібербезпека, НУЛП">
+    <meta name="description" content="Резюме Кульки Юрія Степановича">
+    <meta name="keywords" content="HTML, CSS, резюме, CV, кібербезпека">
     <meta name="author" content="Кулька Юрій Степанович">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Резюме - Кулька Юрій Степанович</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
-        <h1>Кулька Юрій Степанович</h1>
-        <h2>Студент спеціальності “Кібербезпека”</h2>
+    <div class="resume">
+        <div class="circle yellow-circle"></div>
+        <div class="circle blue-circle"></div>
+        <div class="circle small-blue-circle"></div>
 
-        <nav>
-            <a href="#about">Про себе</a> |
-            <a href="#education">Освіта</a> |
-            <a href="#experience">Досвід</a> |
-            <a href="#skills">Навички</a> |
-            <a href="#languages">Мови</a> |
-            <a href="#contacts">Контакти</a>
-        </nav>
+        <header class="header">
+            <div class="name-block">
+                <h1>Кулька<br>Юрій</h1>
+                <p>Степанович</p>
+            </div>
 
-        <hr>
-    </header>
+            <div class="contacts">
+                <p>Львів, Україна</p>
+                <p>+380 XX XXX XX XX</p>
+                <p>yurii.kulka@example.com</p>
+                <p>GitHub Profile</p>
+                <p>Cybersecurity Student</p>
+            </div>
+        </header>
 
-    <main>
-        <section id="about">
-            <h2>Про себе</h2>
-            <p>
-                Я студент другого курсу Національного університету “Львівська політехніка”
-                за спеціальністю “Кібербезпека”. Цікавлюся інформаційною безпекою,
-                вебтехнологіями, комп’ютерними мережами та захистом персональних даних.
-            </p>
-            <p>
-                Моя мета — розвиватися у сфері ІТ, отримувати практичний досвід,
-                працювати з реальними проєктами та вдосконалювати навички програмування.
-            </p>
-        </section>
-
-        <hr>
-
-        <section id="personal">
-            <h2>Особиста інформація</h2>
-
-            <table border="1">
-                <tr>
-                    <th>Поле</th>
-                    <th>Інформація</th>
-                </tr>
-                <tr>
-                    <td>ПІБ</td>
-                    <td>Кулька Юрій Степанович</td>
-                </tr>
-                <tr>
-                    <td>Навчальний заклад</td>
-                    <td>Національний університет “Львівська політехніка”</td>
-                </tr>
-                <tr>
-                    <td>Спеціальність</td>
-                    <td>Кібербезпека</td>
-                </tr>
-                <tr>
-                    <td>Курс</td>
-                    <td>2 курс</td>
-                </tr>
-                <tr>
-                    <td>Варіант</td>
-                    <td>15</td>
-                </tr>
-            </table>
-        </section>
-
-        <hr>
-
-        <section id="education">
-            <h2>Освіта</h2>
-
-            <article>
-                <h3>Національний університет “Львівська політехніка”</h3>
+        <main>
+            <section class="section about">
+                <h2>ABOUT ME</h2>
                 <p>
-                    Спеціальність: <strong>Кібербезпека</strong><br>
-                    Курс: <strong>2</strong><br>
-                    Форма навчання: денна
+                    Я студент другого курсу Національного університету “Львівська політехніка”
+                    за спеціальністю “Кібербезпека”. Цікавлюся інформаційною безпекою,
+                    вебтехнологіями, комп’ютерними мережами та захистом даних.
+                    Прагну розвиватися у сфері ІТ та покращувати свої практичні навички.
                 </p>
-            </article>
-        </section>
+            </section>
 
-        <hr>
+            <div class="two-columns">
+                <section class="section">
+                    <h2>EXPERIENCE</h2>
 
-        <section id="experience">
-            <h2>Практичний досвід</h2>
+                    <article>
+                        <h3>НАВЧАЛЬНІ ПРОЄКТИ</h3>
+                        <h4>2024 — PRESENT</h4>
+                        <p>
+                            Виконання лабораторних робіт і навчальних проєктів з HTML,
+                            CSS, основ веброзробки, комп’ютерних мереж та кібербезпеки.
+                        </p>
+                    </article>
 
-            <p>
-                Практичний досвід отримував під час виконання навчальних проєктів,
-                лабораторних робіт та проходження курсів з ІТ-напрямку.
-            </p>
+                    <article>
+                        <h3>ІТ-КУРСИ ТА ПРАКТИКА</h3>
+                        <h4>2024 — PRESENT</h4>
+                        <p>
+                            Проходження навчальних курсів з ІТ-напрямку, робота з GitHub,
+                            створення простих вебсторінок та ознайомлення з принципами
+                            безпечної роботи в інтернеті.
+                        </p>
+                    </article>
+                </section>
 
-            <ul>
-                <li>Створення простих HTML-сторінок.</li>
-                <li>Робота з базовою структурою вебдокументів.</li>
-                <li>Ознайомлення з Git та GitHub.</li>
-                <li>Виконання навчальних завдань з кібербезпеки.</li>
-                <li>Вивчення основ комп’ютерних мереж.</li>
-                <li>Проходження ІТ-курсів для покращення практичних навичок.</li>
-            </ul>
-        </section>
+                <section class="section">
+                    <h2>EDUCATION</h2>
 
-        <hr>
+                    <article>
+                        <h3>НУЛП</h3>
+                        <h4>2024 — PRESENT</h4>
+                        <p>
+                            Національний університет “Львівська політехніка”.
+                            Спеціальність — Кібербезпека. Студент другого курсу.
+                        </p>
+                    </article>
 
-        <section id="skills">
-            <h2>Навички</h2>
+                    <article>
+                        <h3>НАВЧАННЯ В ІТ</h3>
+                        <h4>2024 — PRESENT</h4>
+                        <p>
+                            Вивчення основ HTML, CSS, Git, GitHub, комп’ютерних мереж,
+                            інформаційної безпеки та захисту персональних даних.
+                        </p>
+                    </article>
+                </section>
+            </div>
 
-            <h3>Технічні навички</h3>
-            <ol>
-                <li>HTML — базовий рівень</li>
-                <li>Git — базовий рівень</li>
-                <li>GitHub — базовий рівень</li>
-                <li>Основи кібербезпеки</li>
-                <li>Основи комп’ютерних мереж</li>
-                <li>Робота з офісними програмами</li>
-            </ol>
+            <section class="section skills-section">
+                <h2>SKILLS</h2>
 
-            <h3>Особисті якості</h3>
-            <ul>
-                <li>Відповідальність</li>
-                <li>Уважність до деталей</li>
-                <li>Бажання навчатися</li>
-                <li>Комунікабельність</li>
-                <li>Вміння працювати з інформацією</li>
-            </ul>
-        </section>
+                <ul class="skills">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>GitHub</li>
+                    <li>Кібербезпека</li>
+                    <li>Комп’ютерні мережі</li>
+                    <li>Офісні програми</li>
+                </ul>
+            </section>
 
-        <hr>
-
-        <section id="languages">
-            <h2>Мови</h2>
-
-            <table border="1">
-                <tr>
-                    <th>Мова</th>
-                    <th>Рівень володіння</th>
-                </tr>
-                <tr>
-                    <td>Українська</td>
-                    <td>Вільно</td>
-                </tr>
-                <tr>
-                    <td>Англійська</td>
-                    <td>Базовий рівень</td>
-                </tr>
-            </table>
-        </section>
-
-        <hr>
-
-        <section id="projects">
-            <h2>Навчальні проєкти</h2>
-
-            <article>
-                <h3>HTML-сторінка резюме</h3>
+            <section class="section activities">
+                <h2>ACTIVITIES</h2>
                 <p>
-                    Створення вебсторінки з використанням основних тегів HTML,
-                    семантичних секцій, списків, таблиць, посилань та заголовків.
+                    У вільний час цікавлюся сучасними ІТ-технологіями, кібербезпекою,
+                    веброзробкою та комп’ютерними мережами. Працюю над навчальними
+                    завданнями, вдосконалюю навички роботи з HTML і CSS, а також
+                    розвиваю уважність до деталей та вміння працювати з технічною інформацією.
                 </p>
-            </article>
+            </section>
 
-            <article>
-                <h3>Навчальні завдання з кібербезпеки</h3>
-                <p>
-                    Ознайомлення з базовими поняттями інформаційної безпеки,
-                    захистом даних, цифровою грамотністю та безпечною роботою в інтернеті.
-                </p>
-            </article>
-        </section>
+            <section class="section languages">
+                <h2>LANGUAGES</h2>
 
-        <hr>
-
-        <section id="contacts">
-            <h2>Контакти</h2>
-
-            <address>
-                Email: <a href="mailto:yurii.kulka@example.com">yurii.kulka@example.com</a><br>
-                Телефон: +380 XX XXX XX XX<br>
-                Місто: Львів, Україна
-            </address>
-        </section>
-
-        <hr>
-
-        <section id="form">
-            <h2>Форма зворотного зв’язку</h2>
-
-            <form action="#" method="post">
-                <p>
-                    <label for="name">Ваше ім’я:</label><br>
-                    <input type="text" id="name" name="name" placeholder="Введіть ім’я" required>
-                </p>
-
-                <p>
-                    <label for="email">Ваш email:</label><br>
-                    <input type="email" id="email" name="email" placeholder="Введіть email" required>
-                </p>
-
-                <p>
-                    <label for="message">Повідомлення:</label><br>
-                    <textarea id="message" name="message" rows="5" cols="40" placeholder="Введіть повідомлення"></textarea>
-                </p>
-
-                <p>
-                    <input type="submit" value="Надіслати">
-                    <input type="reset" value="Очистити">
-                </p>
-            </form>
-        </section>
-    </main>
-
-    <hr>
-
-    <footer>
-        <p>© 2026 Кулька Юрій Степанович</p>
-        <p>Лабораторна робота №2. Розмітка веб-сторінок за допомогою HTML.</p>
-    </footer>
+                <ul>
+                    <li>Українська — вільно</li>
+                    <li>Англійська — базовий рівень</li>
+                </ul>
+            </section>
+        </main>
+    </div>
 </body>
 </html>
