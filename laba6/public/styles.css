@@ -1,0 +1,346 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f7f4ec;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #111111;
+}
+
+.theme-panel {
+    width: 900px;
+    margin: 25px auto 0 auto;
+    text-align: right;
+}
+
+.theme-panel button {
+    padding: 10px 18px;
+    border: 1px solid #111111;
+    background-color: #fbf8ef;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.resume {
+    width: 900px;
+    min-height: 1100px;
+    margin: 15px auto 30px auto;
+    padding: 55px 70px;
+    background-color: #fbf8ef;
+    position: relative;
+    overflow: hidden;
+}
+
+.circle {
+    position: absolute;
+    border-radius: 50%;
+    z-index: 1;
+}
+
+.red-circle {
+    width: 145px;
+    height: 145px;
+    background-color: #ff0000;
+    top: 35px;
+    left: 25px;
+}
+
+.blue-circle {
+    width: 95px;
+    height: 95px;
+    background-color: #aeeeff;
+    right: 35px;
+    bottom: 35px;
+}
+
+.small-blue-circle {
+    width: 42px;
+    height: 42px;
+    background-color: #ff0000;
+    top: 160px;
+    left: 255px;
+}
+
+.header {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    border: 1px dashed #777777;
+    position: relative;
+    z-index: 2;
+}
+
+.name-block {
+    padding: 0 0 0 5px;
+}
+
+.name-block h1 {
+    margin: 0;
+    font-size: 70px;
+    line-height: 0.9;
+    font-weight: 800;
+    letter-spacing: -3px;
+}
+
+.name-block p {
+    margin: 8px 0 0 0;
+    font-size: 27px;
+    font-weight: 700;
+}
+
+.contacts {
+    border-left: 1px dashed #777777;
+    text-align: right;
+    font-size: 14px;
+}
+
+.contacts p {
+    margin: 0;
+    padding: 7px 8px;
+    border-bottom: 1px dashed #777777;
+}
+
+.contacts p:last-child {
+    border-bottom: none;
+}
+
+main {
+    position: relative;
+    z-index: 2;
+}
+
+.section {
+    margin-top: 40px;
+    border: 1px dashed #777777;
+    background-color: rgba(255, 255, 255, 0.25);
+}
+
+.section h2 {
+    margin: 0;
+    padding: 7px 0;
+    border-bottom: 1px dashed #777777;
+    font-size: 27px;
+    line-height: 1;
+}
+
+.section p {
+    margin: 12px 0;
+    font-size: 15px;
+    line-height: 1.45;
+}
+
+.two-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    margin-top: 40px;
+}
+
+.two-columns .section {
+    margin-top: 0;
+    min-height: 315px;
+}
+
+.two-columns .section:first-child {
+    border-right: none;
+}
+
+article {
+    padding: 12px 0;
+}
+
+article h3 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 800;
+}
+
+article h4 {
+    margin: 3px 0 10px 0;
+    font-size: 14px;
+    font-weight: 800;
+}
+
+article p {
+    margin: 0;
+    padding-right: 18px;
+}
+
+.skills {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin: 12px 0 0 0;
+    padding: 0 0 0 25px;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.languages ul {
+    margin: 12px 0;
+    padding-left: 25px;
+    line-height: 1.6;
+}
+
+.comment-card {
+    border-bottom: 1px dashed #777777;
+    padding: 12px 0;
+}
+
+.comment-card:last-child {
+    border-bottom: none;
+}
+
+.comment-card h3 {
+    margin: 0 0 6px 0;
+    font-size: 17px;
+}
+
+.comment-card p {
+    margin: 5px 0;
+}
+
+.contact-section form {
+    padding: 15px 0 0 0;
+}
+
+.contact-section label {
+    display: block;
+    margin-top: 12px;
+    font-weight: 700;
+}
+
+.contact-section input,
+.contact-section textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 6px 0 12px 0;
+    border: 1px solid #777777;
+    background-color: #ffffff;
+    color: #111111;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+}
+
+.contact-section button {
+    padding: 12px 20px;
+    background-color: #ff0000;
+    color: #ffffff;
+    border: none;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+#formResult {
+    font-weight: 700;
+    margin-top: 12px;
+}
+
+.success {
+    color: #15803d;
+}
+
+.error {
+    color: #dc2626;
+}
+
+.footer {
+    position: relative;
+    z-index: 2;
+    margin-top: 40px;
+    border: 1px dashed #777777;
+    padding: 10px;
+}
+
+.footer h2 {
+    margin: 0 0 10px 0;
+    font-size: 24px;
+}
+
+.footer p {
+    margin: 5px 0;
+    font-size: 13px;
+    word-break: break-word;
+}
+
+body.dark-theme {
+    background-color: #111827;
+    color: #f9fafb;
+}
+
+body.dark-theme .resume {
+    background-color: #1f2937;
+}
+
+body.dark-theme .section,
+body.dark-theme .header,
+body.dark-theme .footer {
+    border-color: #d1d5db;
+    background-color: rgba(255, 255, 255, 0.06);
+}
+
+body.dark-theme .section h2,
+body.dark-theme .contacts,
+body.dark-theme .contacts p {
+    border-color: #d1d5db;
+}
+
+body.dark-theme .theme-panel button {
+    background-color: #1f2937;
+    color: #ffffff;
+    border-color: #ffffff;
+}
+
+body.dark-theme .contact-section input,
+body.dark-theme .contact-section textarea {
+    background-color: #111827;
+    color: #ffffff;
+    border-color: #d1d5db;
+}
+
+body.dark-theme .red-circle,
+body.dark-theme .small-blue-circle {
+    background-color: #ff0000;
+}
+
+body.dark-theme .blue-circle {
+    background-color: #155e75;
+}
+
+@media (max-width: 950px) {
+    .resume,
+    .theme-panel {
+        width: 95%;
+    }
+
+    .resume {
+        padding: 35px 25px;
+    }
+
+    .header {
+        grid-template-columns: 1fr;
+    }
+
+    .contacts {
+        border-left: none;
+        border-top: 1px dashed #777777;
+        text-align: left;
+    }
+
+    .two-columns {
+        grid-template-columns: 1fr;
+    }
+
+    .two-columns .section:first-child {
+        border-right: 1px dashed #777777;
+        border-bottom: none;
+    }
+
+    .skills {
+        grid-template-columns: 1fr;
+    }
+
+    .name-block h1 {
+        font-size: 55px;
+    }
+}

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Резюме Кульки Юрія Степановича">
+    <meta name="keywords" content="HTML, CSS, JavaScript, Node.js, Restify, резюме, кібербезпека">
+    <meta name="author" content="Кулька Юрій Степанович">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Резюме - Кулька Юрій Степанович</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="theme-panel">
+        <button id="themeToggle" type="button">Перемкнути тему</button>
+    </div>
+
+    <div class="resume">
+        <div class="circle red-circle"></div>
+        <div class="circle blue-circle"></div>
+        <div class="circle small-blue-circle"></div>
+
+        <header class="header">
+            <div class="name-block">
+                <h1>Кулька<br>Юрій</h1>
+                <p>Степанович</p>
+            </div>
+
+            <div class="contacts">
+                <p>Львів, Україна</p>
+                <p>+380 XX XXX XX XX</p>
+                <p>yurii.kulka@example.com</p>
+                <p>GitHub Profile</p>
+                <p>Cybersecurity Student</p>
+            </div>
+        </header>
+
+        <main>
+            <section class="section about">
+                <h2>ABOUT ME</h2>
+                <p>
+                    Я студент другого курсу Національного університету “Львівська політехніка”
+                    за спеціальністю “Кібербезпека”. Цікавлюся інформаційною безпекою,
+                    вебтехнологіями, комп’ютерними мережами та захистом даних.
+                    Прагну розвиватися у сфері ІТ та покращувати свої практичні навички.
+                </p>
+            </section>
+
+            <div class="two-columns">
+                <section class="section">
+                    <h2>EXPERIENCE</h2>
+
+                    <article>
+                        <h3>НАВЧАЛЬНІ ПРОЄКТИ</h3>
+                        <h4>2024 — PRESENT</h4>
+                        <p>
+                            Виконання лабораторних робіт і навчальних проєктів з HTML,
+                            CSS, JavaScript, Node.js, комп’ютерних мереж та кібербезпеки.
+                        </p>
+                    </article>
+
+                    <article>
+                        <h3>ІТ-КУРСИ ТА ПРАКТИКА</h3>
+                        <h4>2024 — PRESENT</h4>
+                        <p>
+                            Проходження навчальних курсів з ІТ-напрямку, робота з GitHub,
+                            створення вебсторінок та ознайомлення з принципами безпечної роботи в інтернеті.
+                        </p>
+                    </article>
+                </section>
+
+                <section class="section">
+                    <h2>EDUCATION</h2>
+
+                    <article>
+                        <h3>НУЛП</h3>
+                        <h4>2024 — PRESENT</h4>
+                        <p>
+                            Національний університет “Львівська політехніка”.
+                            Спеціальність — Кібербезпека. Студент другого курсу.
+                        </p>
+                    </article>
+
+                    <article>
+                        <h3>НАВЧАННЯ В ІТ</h3>
+                        <h4>2024 — PRESENT</h4>
+                        <p>
+                            Вивчення основ HTML, CSS, JavaScript, Git, GitHub,
+                            Node.js, комп’ютерних мереж та інформаційної безпеки.
+                        </p>
+                    </article>
+                </section>
+            </div>
+
+            <section class="section skills-section">
+                <h2>SKILLS</h2>
+
+                <ul class="skills">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>Node.js</li>
+                    <li>GitHub</li>
+                    <li>Кібербезпека</li>
+                    <li>Комп’ютерні мережі</li>
+                    <li>Restify</li>
+                    <li>Робота з API</li>
+                </ul>
+            </section>
+
+            <section class="section activities">
+                <h2>ACTIVITIES</h2>
+                <p>
+                    У вільний час цікавлюся сучасними ІТ-технологіями, кібербезпекою,
+                    веброзробкою та комп’ютерними мережами. Працюю над навчальними
+                    завданнями, вдосконалюю навички роботи з HTML, CSS, JavaScript та Node.js.
+                </p>
+            </section>
+
+            <section class="section languages">
+                <h2>LANGUAGES</h2>
+
+                <ul>
+                    <li>Українська — вільно</li>
+                    <li>Англійська — базовий рівень</li>
+                </ul>
+            </section>
+
+            <section class="section comments-section">
+                <h2>COMMENTS FROM PREVIOUS EMPLOYERS</h2>
+                <div id="commentsContainer">
+                    <p>Завантаження коментарів...</p>
+                </div>
+            </section>
+
+            <section class="section contact-section">
+                <h2>CONTACT FORM</h2>
+
+                <form id="contactForm">
+                    <label for="name">Ім’я</label>
+                    <input type="text" id="name" name="name" placeholder="Введіть ім’я" required>
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Введіть email" required>
+
+                    <label for="subject">Тема</label>
+                    <input type="text" id="subject" name="subject" placeholder="Введіть тему" required>
+
+                    <label for="message">Повідомлення</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Введіть повідомлення" required></textarea>
+
+                    <button type="submit">Відправити</button>
+
+                    <p id="formResult"></p>
+                </form>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <h2>LOCAL STORAGE INFO</h2>
+            <div id="storageInfo"></div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
